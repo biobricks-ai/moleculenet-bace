@@ -1,0 +1,48 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "columns": [
+    {
+      "name": "smiles",
+      "@type": "cheminf:CHEMINF_000018",
+      "description": "Canonical SMILES string of the compound",
+      "dataType": "string"
+    },
+    {
+      "name": "cid",
+      "description": "Compound ID",
+      "dataType": "string"
+    },
+    {
+      "name": "class",
+      "description": "Binary classification label (1 = inhibitor, 0 = non-inhibitor)",
+      "dataType": "integer"
+    },
+    {
+      "name": "model",
+      "description": "Dataset split assignment (Train/Test/Valid)",
+      "dataType": "string"
+    },
+    {
+      "name": "pic50",
+      "@type": "obo:OBI_0001927",
+      "description": "Negative log of the IC50 value",
+      "unitCode": "log(M)",
+      "measurementTechnique": "Binding Assay"
+    },
+    {
+      "name": "mw",
+      "description": "Molecular Weight",
+      "unitCode": "g/mol",
+      "dataType": "float"
+    },
+    {
+      "name": "alogp",
+      "description": "Calculated AlogP (partition coefficient)",
+      "dataType": "float"
+    }
+  ]
+}

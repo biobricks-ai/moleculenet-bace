@@ -1,0 +1,10 @@
+{
+  "@context": {"@vocab": "https://schema.org/", "dcterms": "http://purl.org/dc/terms/"},
+  "@type": "DataDownload",
+  "name": "MoleculeNet BACE Dataset",
+  "url": "http://deepchem.io.s3-website-us-west-1.amazonaws.com/datasets/bace.csv",
+  "dateAccessed": "2026-01-29",
+  "dcterms:source": "MoleculeNet",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "citation": "Subramanian, G., Ramsundar, B., Pande, V., & Denny, R. A. (2016). Computational modeling of β-secretase 1 (BACE-1) inhibitors using ligand based approaches. Journal of chemical information and modeling, 56(10), 1936-1949."
+}

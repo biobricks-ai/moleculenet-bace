@@ -1,0 +1,25 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "@type": "dcat:Dataset",
+  "name": "moleculenet-bace",
+  "description": "BACE dataset from MoleculeNet containing SMILES and inhibitory activity (pIC50 and binary class) for beta-secretase 1 (BACE-1). The dataset includes 1513 compounds with their 2D structures and binding results.",
+  "keywords": ["toxicology", "chemistry", "BACE-1", "Alzheimer's", "inhibitor", "drug discovery"],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "dateCreated": "2026-01-29",
+  "version": "1.0.0",
+  "creator": {"@type": "Organization", "name": "BioBricks.ai"},
+  "distribution": [{
+    "@type": "dcat:Distribution",
+    "name": "bace.parquet",
+    "contentUrl": "brick/bace.parquet",
+    "encodingFormat": "application/x-parquet"
+  }],
+  "measurementTechnique": "Binding Assay",
+  "variableMeasured": ["pIC50", "Inhibitor Class"]
+}
